@@ -1,129 +1,899 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>AI-Powered Virtual Museum Guide</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Visionary Guides is an AI-powered virtual museum guide that enables interactive museum exploration through natural-language questions and curated knowledge retrieval.">
+
+    <title>Visionary Guides | AI-Powered Virtual Museum Guide</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
-    <!-- HERO SECTION -->
-    <div class="hero">
-    <div class="hero-content">
-        <h1>AI-Powered Virtual Museum Guide</h1>
-        <p>Your personal guide to culture, art & history powered by Multimodal AI</p>
-        <a href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL" class="btn">
-            View Source Code
-        </a>
-    </div>
-</div>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+
+            <a href="#top" class="brand">
+                Visionary<span>Guides</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#features">Features</a>
+                <a href="#demo">Demo</a>
+                <a href="#workflow">Workflow</a>
+                <a href="#architecture">Architecture</a>
+                <a href="#technology">Technology</a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+
+            <div class="project-disclaimer">
+                HACKATHON PROJECT · VISIONARY GUIDES
+                <span>
+                    An interactive virtual museum guide for exploring
+                    culture, art and history through question-driven learning.
+                </span>
+            </div>
+
+            <div class="project-label">
+                ARTIFICIAL INTELLIGENCE / NATURAL LANGUAGE PROCESSING / KNOWLEDGE RETRIEVAL
+            </div>
+
+            <h1>
+                Visionary Guides
+                <span>AI-Powered Virtual Museum Guide</span>
+            </h1>
+
+            <p class="hero-description">
+                Your personal guide to culture, art and history.
+                Explore museum exhibits, ask questions in natural language
+                and discover information through a curated knowledge base
+                supported by intelligent fuzzy matching.
+            </p>
+
+            <div class="hero-actions">
+
+                <a
+                    href="https://visionaryguides-ai-museum-final.netlify.app/"
+                    class="btn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    Explore Live Application
+                </a>
+
+                <a href="#demo" class="btn btn-secondary">
+                    Watch Project Demo
+                </a>
+
+            </div>
+
+            <div class="hero-meta">
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>Fuzzy Matching</span>
+                <span>Curated Knowledge Base</span>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- OVERVIEW -->
+    <section id="overview">
+        <div class="container">
+
+            <div class="section-label">01 / PROJECT OVERVIEW</div>
+
+            <h2>Making Museum Exploration Interactive</h2>
+
+            <p class="section-description">
+                Visionary Guides is an AI-powered virtual museum guide
+                designed to make cultural and historical information
+                easier to explore. Instead of relying only on static
+                exhibit descriptions, visitors can select an exhibit
+                and ask questions in their own words.
+
+                The application uses a curated question bank and
+                fuzzy matching techniques to identify relevant
+                questions and retrieve corresponding information.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Interactive Exploration</h3>
+                    <p>
+                        Visitors can explore selected museum exhibits
+                        through a question-driven experience.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Intelligent Question Matching</h3>
+                    <p>
+                        Fuzzy matching helps identify relevant
+                        questions despite variations in wording.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Curated Knowledge</h3>
+                    <p>
+                        Responses are retrieved from a structured
+                        museum question bank.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
 
     <!-- PROBLEM STATEMENT -->
-    <section>
-        <h2>Problem Statement</h2>
-        <p>
-            Most digital museum platforms provide only static information without real-time
-            interaction. Visitors cannot ask natural questions or receive instant guidance.
-            This creates a need for an intelligent AI-powered virtual museum guide that allows
-            interactive learning with verified, hallucination-free responses.
-        </p>
-    </section>
+    <section id="problem" class="section-alt">
+        <div class="container">
 
-    <!-- DEMO VIDEO -->
-    <section>
-        <h2>Project Demo Video</h2>
-        <div style="display:flex; justify-content:center; margin-top:20px;">
-            <iframe width="720" height="405"
-                src="https://www.youtube.com/embed/Knkr9M0EXOU"
-                frameborder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-            </iframe>
+            <div class="section-label">02 / PROBLEM STATEMENT</div>
+
+            <h2>Beyond Static Museum Information</h2>
+
+            <p class="section-description">
+                Traditional digital museum platforms often present
+                information through static descriptions. Visitors
+                may have additional questions that are not directly
+                addressed by the information displayed alongside
+                an exhibit.
+
+                This creates an opportunity for a more interactive
+                approach to museum learning, where visitors can
+                ask questions naturally and receive relevant
+                information through an accessible digital guide.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Limited Interaction</h3>
+                    <p>
+                        Static exhibit descriptions do not always
+                        support visitors' individual questions.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Flexible Questioning</h3>
+                    <p>
+                        Visitors need a way to explore information
+                        using their own wording and phrasing.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Reliable Information</h3>
+                    <p>
+                        Answers should be grounded in curated
+                        museum information rather than unsupported
+                        responses.
+                    </p>
+                </article>
+
+            </div>
 
         </div>
     </section>
 
-    <!-- ✅ LIVE WEBSITE (NOW DIRECTLY AFTER VIDEO) -->
-    <section>
-        <h2>Live Website</h2>
-        <a class="btn"
-           href="https://visionaryguides-ai-museum-final.netlify.app/"
-           target="_blank">
-           Open Live Website
-        </a>
-    </section>
 
-    <!-- SYSTEM ARCHITECTURE (DATASET + FLOW) -->
-    <section>
-        <h2>System Architecture</h2>
-        <ul>
-            <li>User selects a museum exhibit</li>
-            <li>User asks a question in natural language</li>
-            <li>AI performs fuzzy search on dataset</li>
-            <li>Matching answer is fetched from question-bank</li>
-            <li>Verified result is displayed instantly</li>
-            <li>No hallucinations – fallback with reference if unknown</li>
-        </ul>
+    <!-- FEATURES -->
+    <section id="features">
+        <div class="container">
 
-        <br>
-        <a class="btn"
-           href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/question-bank.md"
-           target="_blank">
-            View Full Dataset
-        </a>
-    </section>
+            <div class="section-label">03 / CORE FEATURES</div>
 
-    <!-- WORKING -->
-    <section>
-        <h2>Working Process</h2>
-        <ul>
-            <li>Open the web application</li>
-            <li>Choose a museum exhibit from the dropdown</li>
-            <li>Ask any question in your own words</li>
-            <li>AI performs fuzzy matching on dataset</li>
-            <li>Accurate answer is displayed instantly</li>
-            <li>Unknown queries return safe fallback response</li>
-        </ul>
-    </section>
+            <h2>Explore, Ask and Discover</h2>
 
-    <!-- TECHNOLOGIES -->
-    <section>
-        <h2>Technologies Used</h2>
-        <div class="tech">
-            React.js | Node.js | Express.js | Fuzzy Matching AI | HTML | CSS | JavaScript | GitHub | Netlify
+            <p class="section-description">
+                The platform combines an interactive frontend,
+                flexible question matching and a curated
+                museum knowledge resource.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Live Museum Q&A</h3>
+                    <p>
+                        Ask questions about selected museum exhibits
+                        using natural language.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Fuzzy Search</h3>
+                    <p>
+                        Identify relevant questions while supporting
+                        variations in wording and common typing differences.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Curated Question Bank</h3>
+                    <p>
+                        Retrieve relevant information from a structured
+                        collection of museum questions and answers.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Fallback Handling</h3>
+                    <p>
+                        Provide a fallback response when a suitable
+                        answer cannot be identified.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Accessible Experience</h3>
+                    <p>
+                        Provide a straightforward interface for
+                        exploring museum information.
+                    </p>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Extensible Knowledge Base</h3>
+                    <p>
+                        Expand the collection by adding questions
+                        and information about additional exhibits.
+                    </p>
+                </article>
+
+            </div>
+
         </div>
     </section>
+
+
+    <!-- PROJECT DEMO -->
+    <section id="demo" class="section-alt">
+        <div class="container">
+
+            <div class="section-label">04 / PROJECT DEMONSTRATION</div>
+
+            <h2>See Visionary Guides in Action</h2>
+
+            <p class="section-description">
+                Watch the project demonstration to explore
+                the virtual museum guide and its interactive
+                question-answering experience.
+            </p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/Knkr9M0EXOU"
+                    title="Visionary Guides Virtual Museum Guide Demonstration"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- WORKFLOW -->
+    <section id="workflow">
+        <div class="container">
+
+            <div class="section-label">05 / APPLICATION WORKFLOW</div>
+
+            <h2>How the Museum Guide Works</h2>
+
+            <p class="section-description">
+                The application follows a question-answering workflow
+                that connects exhibit selection, user input,
+                backend processing and curated information retrieval.
+            </p>
+
+            <div class="process-grid">
+
+                <article class="process-step">
+                    <span class="step-number">01</span>
+                    <h3>Open the Application</h3>
+                    <p>
+                        The visitor opens the virtual museum guide
+                        through the web interface.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">02</span>
+                    <h3>Select an Exhibit</h3>
+                    <p>
+                        The visitor chooses a museum exhibit
+                        from the available curated list.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">03</span>
+                    <h3>Ask a Question</h3>
+                    <p>
+                        A question about the selected exhibit
+                        is entered using natural language.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">04</span>
+                    <h3>Fuzzy Matching</h3>
+                    <p>
+                        The application identifies relevant
+                        questions using fuzzy matching techniques.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">05</span>
+                    <h3>Retrieve Information</h3>
+                    <p>
+                        A matching answer is retrieved
+                        from the curated question bank.
+                    </p>
+                </article>
+
+                <article class="process-step">
+                    <span class="step-number">06</span>
+                    <h3>Display the Response</h3>
+                    <p>
+                        The relevant answer is displayed,
+                        or a fallback is provided when
+                        a suitable match is unavailable.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ARCHITECTURE -->
+    <section id="architecture" class="section-alt">
+        <div class="container">
+
+            <div class="section-label">06 / SYSTEM ARCHITECTURE</div>
+
+            <h2>From Visitor Questions to Curated Answers</h2>
+
+            <p class="section-description">
+                Visionary Guides uses a frontend–backend architecture.
+                The visitor interacts with the React interface,
+                while backend API processing connects the question
+                to the fuzzy matching logic and curated question bank.
+            </p>
+
+            <div class="architecture-flow">
+
+                <article class="architecture-card">
+                    <span class="architecture-number">01</span>
+                    <h3>Visitor Interface</h3>
+                    <p>
+                        The visitor selects a museum exhibit
+                        and submits a natural-language question.
+                    </p>
+                </article>
+
+                <div class="architecture-arrow">↓</div>
+
+                <article class="architecture-card">
+                    <span class="architecture-number">02</span>
+                    <h3>React Frontend</h3>
+                    <p>
+                        The frontend handles the interactive
+                        museum experience and communicates
+                        with the backend API.
+                    </p>
+                </article>
+
+                <div class="architecture-arrow">↓</div>
+
+                <article class="architecture-card">
+                    <span class="architecture-number">03</span>
+                    <h3>Node.js and Express.js</h3>
+                    <p>
+                        The backend receives and processes
+                        the question through the application API.
+                    </p>
+                </article>
+
+                <div class="architecture-arrow">↓</div>
+
+                <article class="architecture-card">
+                    <span class="architecture-number">04</span>
+                    <h3>Fuzzy Matching and Question Bank</h3>
+                    <p>
+                        The system searches for a relevant
+                        question and retrieves its curated answer.
+                    </p>
+                </article>
+
+                <div class="architecture-arrow">↓</div>
+
+                <article class="architecture-card architecture-result">
+                    <span class="architecture-number">05</span>
+                    <h3>Answer or Fallback</h3>
+                    <p>
+                        The application returns the matching
+                        information or a fallback response
+                        when no suitable match is found.
+                    </p>
+                </article>
+
+            </div>
+
+            <div class="dataset-link">
+                <h3>Explore the Museum Knowledge Base</h3>
+                <p>
+                    The question bank contains curated museum-related
+                    questions and answers used by the application.
+                </p>
+
+                <a
+                    href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/question-bank.md"
+                    class="btn btn-secondary"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View Full Question Bank
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EXAMPLE QUESTIONS -->
+    <section id="examples">
+        <div class="container">
+
+            <div class="section-label">07 / EXAMPLE QUESTIONS</div>
+
+            <h2>Discover Museum Knowledge</h2>
+
+            <p class="section-description">
+                These are examples of questions visitors can
+                explore through the museum guide.
+            </p>
+
+            <div class="question-grid">
+
+                <article class="question-card">
+                    <span class="question-category">ART</span>
+                    <p>Who painted the Mona Lisa?</p>
+                </article>
+
+                <article class="question-card">
+                    <span class="question-category">HISTORY</span>
+                    <p>What is the Rosetta Stone?</p>
+                </article>
+
+                <article class="question-card">
+                    <span class="question-category">CULTURE</span>
+                    <p>Give me a fun fact about the Dancing Girl.</p>
+                </article>
+
+                <article class="question-card">
+                    <span class="question-category">SCULPTURE</span>
+                    <p>Which museum has the Veiled Rebecca?</p>
+                </article>
+
+                <article class="question-card">
+                    <span class="question-category">HERITAGE</span>
+                    <p>Tell me more about Tipu Sultan's Sword.</p>
+                </article>
+
+                <article class="question-card">
+                    <span class="question-category">HISTORY</span>
+                    <p>When was the Ashokan Lion Capital built?</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TECHNOLOGY -->
+    <section id="technology" class="section-alt">
+        <div class="container">
+
+            <div class="section-label">08 / TECHNOLOGY STACK</div>
+
+            <h2>Technologies Behind the Project</h2>
+
+            <p class="section-description">
+                The project combines frontend and backend
+                web technologies with fuzzy matching
+                and a curated information resource.
+            </p>
+
+            <div class="technology-groups">
+
+                <div class="technology-group">
+                    <h3>Frontend Development</h3>
+                    <div class="tech">
+                        <span>React.js</span>
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Backend Development</h3>
+                    <div class="tech">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Intelligent Text Processing</h3>
+                    <div class="tech">
+                        <span>Fuzzy Matching</span>
+                        <span>Question Matching</span>
+                    </div>
+                </div>
+
+                <div class="technology-group">
+                    <h3>Knowledge and Deployment</h3>
+                    <div class="tech">
+                        <span>Curated Question Bank</span>
+                        <span>GitHub</span>
+                        <span>Netlify</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
 
     <!-- RESULTS -->
-    <section>
-        <h2>Results</h2>
-        <p>
-            The system successfully answers museum-related questions with high accuracy,
-            prevents hallucinations using dataset validation, and delivers fast responses
-            across all devices with excellent reliability.
-        </p>
+    <section id="results">
+        <div class="container">
+
+            <div class="section-label">09 / PROJECT OUTCOMES</div>
+
+            <h2>Bringing Museum Information to Life</h2>
+
+            <p class="section-description">
+                Visionary Guides demonstrates how curated knowledge,
+                flexible question matching and full-stack web
+                development can support a more interactive
+                digital museum experience.
+            </p>
+
+            <div class="results-grid">
+
+                <article class="results-card">
+                    <h3>Interactive Q&A</h3>
+                    <p>
+                        Enables visitors to ask questions
+                        about selected museum exhibits.
+                    </p>
+                </article>
+
+                <article class="results-card">
+                    <h3>Flexible Matching</h3>
+                    <p>
+                        Supports variations in question wording
+                        through fuzzy matching.
+                    </p>
+                </article>
+
+                <article class="results-card">
+                    <h3>Curated Information</h3>
+                    <p>
+                        Retrieves answers from a structured
+                        museum knowledge resource.
+                    </p>
+                </article>
+
+                <article class="results-card">
+                    <h3>Fallback Handling</h3>
+                    <p>
+                        Provides an alternative response
+                        when a suitable answer is unavailable.
+                    </p>
+                </article>
+
+                <article class="results-card">
+                    <h3>Full-Stack Integration</h3>
+                    <p>
+                        Demonstrates integration between
+                        a React frontend and an Express backend.
+                    </p>
+                </article>
+
+                <article class="results-card">
+                    <h3>Extensible Platform</h3>
+                    <p>
+                        Provides a foundation for adding
+                        more museums and exhibit information.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
     </section>
 
-    <!-- PROJECT DOCUMENTS (REPLACES PPT/REPORT LIKE DROWSINESS) -->
-    <section>
-        <h2>Project Documents</h2>
-        <a class="btn"
-           href="https://visionaryguides-ai-museum-final.netlify.app/"
-           target="_blank">
-           Open Live Website
-        </a>
 
-        <a class="btn"
-           href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/question-bank.md"
-           target="_blank">
-           Download Dataset
-        </a>
+    <!-- FUTURE ROADMAP -->
+    <section id="roadmap" class="section-alt">
+        <div class="container">
+
+            <div class="section-label">10 / FUTURE SCOPE</div>
+
+            <h2>Where the Project Can Go Next</h2>
+
+            <p class="section-description">
+                The existing platform provides a foundation
+                for further improvements in accessibility,
+                visitor interaction and museum knowledge coverage.
+            </p>
+
+            <div class="overview-grid">
+
+                <article class="overview-card">
+                    <h3>Multilingual Interaction</h3>
+                    <p>
+                        Extend the experience to support
+                        visitors using different languages.
+                    </p>
+                    <span class="roadmap-status">Future enhancement</span>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Voice-Based Interaction</h3>
+                    <p>
+                        Explore speech-based questions
+                        and audio responses.
+                    </p>
+                    <span class="roadmap-status">Future enhancement</span>
+                </article>
+
+                <article class="overview-card">
+                    <h3>Image-Based Exploration</h3>
+                    <p>
+                        Introduce image-based exhibit
+                        discovery and interaction.
+                    </p>
+                    <span class="roadmap-status">Future enhancement</span>
+                </article>
+
+            </div>
+
+        </div>
     </section>
+
+
+    <!-- PROJECT RESOURCES -->
+    <section id="resources">
+        <div class="container">
+
+            <div class="section-label">11 / PROJECT RESOURCES</div>
+
+            <h2>Explore the Project</h2>
+
+            <p class="section-description">
+                Access the live application, source code,
+                curated question bank and project documentation.
+            </p>
+
+            <div class="resource-grid">
+
+                <article class="resource-card">
+                    <h3>Live Application</h3>
+                    <p>
+                        Explore the deployed virtual museum guide.
+                    </p>
+                    <a
+                        href="https://visionaryguides-ai-museum-final.netlify.app/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Open Application →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Source Code</h3>
+                    <p>
+                        Explore the project's frontend,
+                        backend and implementation.
+                    </p>
+                    <a
+                        href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View Repository →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Question Bank</h3>
+                    <p>
+                        Explore the curated museum
+                        questions and answers.
+                    </p>
+                    <a
+                        href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/question-bank.md"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View Dataset →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Project Presentation</h3>
+                    <p>
+                        Access the project presentation
+                        and supporting documentation.
+                    </p>
+                    <a
+                        href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/VisionaryGuides_VirtualMuseum_MidSubmission.pptx"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View Presentation →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Project PDF</h3>
+                    <p>
+                        Explore the museum guide
+                        project document.
+                    </p>
+                    <a
+                        href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL/blob/master/Museum%20guide%20(2).pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        View PDF →
+                    </a>
+                </article>
+
+                <article class="resource-card">
+                    <h3>Demo Video</h3>
+                    <p>
+                        Watch the recorded project demonstration.
+                    </p>
+                    <a
+                        href="https://www.youtube.com/watch?v=Knkr9M0EXOU"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Watch Demo →
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- LIVE APPLICATION CTA -->
+    <section id="live-application" class="section-alt">
+        <div class="container">
+
+            <div class="section-label">12 / EXPERIENCE THE PROJECT</div>
+
+            <h2>Step Into the Virtual Museum</h2>
+
+            <p class="section-description">
+                Explore exhibits, ask questions and discover
+                stories from culture, art and history.
+            </p>
+
+            <a
+                href="https://visionaryguides-ai-museum-final.netlify.app/"
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open Visionary Guides
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- FINAL CTA -->
+    <section class="explore-section">
+        <div class="container">
+
+            <div class="section-label">EXPLORE THE IMPLEMENTATION</div>
+
+            <h2>Curiosity Meets Technology</h2>
+
+            <p>
+                Discover how interactive web development,
+                fuzzy matching and curated knowledge resources
+                come together in Visionary Guides.
+            </p>
+
+            <a
+                href="https://github.com/harshitha-urss/VisionaryGuides-MuseumAI-FINAL"
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Explore Source Code
+            </a>
+
+        </div>
+    </section>
+
 
     <!-- FOOTER -->
-    <footer>
-        <p>Developed by Harshitha M V | AI & ML Engineer</p>
+    <footer class="site-footer">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    Visionary<span>Guides</span>
+                </div>
+
+                <p class="footer-author">
+                    HARSHITHA M V
+                </p>
+
+                <p class="footer-project">
+                    AI-Powered Virtual Museum Guide | Visionary Guides
+                </p>
+
+                <p class="footer-role">
+                    AI Engineer | Generative AI | Machine Learning | Deep Learning
+                </p>
+
+                <a href="#top" class="back-to-top">
+                    Back to top ↑
+                </a>
+
+            </div>
+
+        </div>
     </footer>
 
 </body>
